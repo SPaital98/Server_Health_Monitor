@@ -96,5 +96,6 @@ This runs the script every 2 minutes.
 
 To verify cron logs:
 
-tail -f /var/log/cron
+cat logs/health.log
 
+![Alt text for the image](https://github.com/SPaital98/Server_Health_Monitor/blob/79ee6e58f7972d3cb8e0fc64d087ad22c1a32512/Health_Monitor.PNG)
